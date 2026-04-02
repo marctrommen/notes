@@ -10,7 +10,7 @@ title: "Colomba Pasquale - italienischer Osterkuchen"
 
 ## Siehe auch
 
-*   [YouTube]https://www.youtube.com/watch?v=FbuNW5IMg9E)
+*   [YouTube](https://www.youtube.com/watch?v=FbuNW5IMg9E)
 
 ## Zutaten 
 
@@ -37,11 +37,11 @@ title: "Colomba Pasquale - italienischer Osterkuchen"
 ## Zubereitung
 
 *	Rosinen zum Einweichen in Rum einlegen
-*	[Vorteig erstellen](#Zubereitung Vorteig)
-*	[Weiterverarbeitung Vorteig](#Weiterverarbeitung Vorteig)
-*	[Teig verarbeiten](#Teig verarbeiten)
+*	[Vorteig erstellen](#zubereitung-vorteig)
+*	[Weiterverarbeitung Vorteig](#weiterverarbeitung-vorteig)
+*	[Teig verarbeiten](#teig-verarbeiten)
 *	Backofen vorheizen: 170 Grad bei Ober-/Unterhitze
-*	[Zubereitung der Glasur](#Zubereitung der Glasur)
+*	[Zubereitung der Glasur](#zubereitung-der-glasur)
 *	Colomba im unteren Drittel des Ofens backen für 20 bis 30 Minuten backen.
 
 ## Zubereitung Vorteig
