@@ -35,7 +35,7 @@ title: "Rezepte"
 *   [Nudeln mit Linsen-Bolognese](nudeln_mit_linsenbolognese)
 *   [Nudeln mit Tomatensoße und Burrata](nudeln_mit_tomaten_und_burrata)
 *   [Ofengemüse](ofengemuese)
-*   [Ofenkürbis][ofenkuerbis]
+*   [Ofenkürbis](ofenkuerbis)
 *   [Quiche Lorraine](quiche_lorraine)
 *   [Pizzateig](pizzateig)
 *   [Polenta / Polenta mit Parmesan gratiniert](polenta)
