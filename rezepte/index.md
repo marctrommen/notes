@@ -19,6 +19,7 @@ title: "Rezepte"
 
 *   [Asiatisches Kürbisgericht](asiatisches_kürbisgericht)
 *   [Asiatisches Ramen mit Lachs](asiatisches_ramen_mit_lachs)
+*   [Bohnensalat mit Feta](bohnensalat_mit_feta)
 *   [Bolognese-Soße](bolognese_sosse)
 *   [Bratwürstchen in Tomatensoße mit Kapern](bratwuerste_mit_tomatensosse)
 *   [Gnocchi aus Kartoffeln](gnocchi_kartoffel)
@@ -41,6 +42,8 @@ title: "Rezepte"
 *   [Semmelknödel](semmelknoedel)
 *   [Sushi](sushi)
 *   [Tomatensoße für Nudeln](tomatennudelsosse)
+*   [Tzatsiki](tzatsiki)
+*   [Veganes Gyros](veganes_gyros)
 
 
 ## Backwaren
