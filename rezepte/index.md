@@ -28,6 +28,7 @@ title: "Rezepte"
 *   [Griechischer Bauernsalatz](griechischer_bauernsalat)
 *   [Grießnockerl-Suppe](grießnockerlsuppe)
 *   [Hühnersuppe](huehnersuppe)
+*   [Käsespätzle](kaesespaetzle)
 *   [Kürbis Mais Pfanne](kürbis_mais_pfanne)
 *   [Lasagne](lasagne)
 *   [Nudelauflauf mit Spinat und Schinken, überbacken mit Käse](nudelauflauf_spinat_schinken_kaese)
