@@ -39,6 +39,7 @@ title: "Rezepte"
 *   [Quiche Lorraine](quiche_lorraine)
 *   [Pizzateig](pizzateig)
 *   [Polenta / Polenta mit Parmesan gratiniert](polenta)
+*   [Rahmwirsing](rahmwirsing)
 *   [Ragù alla Genovese](bolognese_art_genovese)
 *   [Rinderschmorbraten im Ofen](rinderschmorbraten_im_ofen)
 *   [Risotto mit Pilzen](risotto_mit_pilzen)
