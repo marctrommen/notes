@@ -41,6 +41,7 @@ title: "Rezepte"
 *   [Polenta / Polenta mit Parmesan gratiniert](polenta)
 *   [Rahmwirsing](rahmwirsing)
 *   [Ragù alla Genovese](bolognese_art_genovese)
+*   [Rehragout](rehragout)
 *   [Rinderschmorbraten im Ofen](rinderschmorbraten_im_ofen)
 *   [Risotto mit Pilzen](risotto_mit_pilzen)
 *   [Rote Linsen Curry mit Süßkartoffeln](rote_linsen_curry_mit_suesskartoffeln)
