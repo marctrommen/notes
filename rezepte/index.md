@@ -62,6 +62,7 @@ title: "Rezepte"
 *   [Guglhupf mit Hefe, Sultaninen, Zitronat, Orangeat](guglhupf)
 *   [Karottenkuchen](karottenkuchen)
 *   [Mohnschnecken](mohnschnecken)
+*   [Roggenvollkornbrot aus Sauerteig](roggenvollkornbrot_aus_sauerteig)
 *   [Rosinensemmeln](rosinensemmeln)
 *   [Vollkornbrot](vollkornbrot)
 *   [Vollkornsemmeln als Bäckerblume](vollkornsemmeln)
