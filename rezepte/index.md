@@ -27,6 +27,7 @@ title: "Rezepte"
 *   [Gnocchi aus Kartoffeln](gnocchi_kartoffel)
 *   [Griechischer Bauernsalatz](griechischer_bauernsalat)
 *   [Grießnockerl-Suppe](grießnockerlsuppe)
+*   [Hühnersuppe](huehnersuppe)
 *   [Kürbis Mais Pfanne](kürbis_mais_pfanne)
 *   [Lasagne](lasagne)
 *   [Nudelauflauf mit Spinat und Schinken, überbacken mit Käse](nudelauflauf_spinat_schinken_kaese)
