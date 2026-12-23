@@ -99,3 +99,4 @@ title: "Rezepte"
 *   [Ingwer-Shot](ingwer_shot)
 *   [Kräuterquark](kräuterquark)
 *   [Obazda](obazda)
+*   [Tzatsiki](tzatsiki)
