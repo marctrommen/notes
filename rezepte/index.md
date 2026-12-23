@@ -25,6 +25,7 @@ title: "Rezepte"
 *   [Flammkuchen](flammkuchen)
 *   [Gemüsequiche](gemuesequiche)
 *   [Gnocchi aus Kartoffeln](gnocchi_kartoffel)
+*   [Griechischer Bauernsalatz](griechischer_bauernsalat)
 *   [Grießnockerl-Suppe](grießnockerlsuppe)
 *   [Kürbis Mais Pfanne](kürbis_mais_pfanne)
 *   [Lasagne](lasagne)
