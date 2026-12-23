@@ -23,6 +23,7 @@ title: "Rezepte"
 *   [Bolognese-Soße](bolognese_sosse)
 *   [Bratwürstchen in Tomatensoße mit Kapern](bratwuerste_mit_tomatensosse)
 *   [Flammkuchen](flammkuchen)
+*   [Gemüsequiche](gemuesequiche)
 *   [Gnocchi aus Kartoffeln](gnocchi_kartoffel)
 *   [Grießnockerl-Suppe](grießnockerlsuppe)
 *   [Kürbis Mais Pfanne](kürbis_mais_pfanne)
