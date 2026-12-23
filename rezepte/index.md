@@ -57,9 +57,6 @@ title: "Rezepte"
 *   [Apfelkuchen](apfelkuchen)
 *   [Apfelstrudel mit Filo-Teig](apfelstrudel_mit_filoteig)
 *   [Cantuccini (kalorienarm)](cantuccini_kalorienarm)
-*   [Colomba Pasquale 1](colomba_1)
-*   [Colomba Pasquale 2](colomba_2)
-*   [Elisenlebkuchen](elisenlebkuchen)
 *   [Guglhupf mit Hefe, Sultaninen, Zitronat, Orangeat](guglhupf)
 *   [Karottenkuchen](karottenkuchen)
 *   [Mohnschnecken](mohnschnecken)
@@ -81,11 +78,15 @@ title: "Rezepte"
 *   [Pfannkuchen](pfannkuchen)
 *   [Tiramisu](tiramisu)
 
-## Weihnachten
+## Weihnachten / Ostern
 
+*   [Colomba Pasquale 1](colomba_1)
+*   [Colomba Pasquale 2](colomba_2)
 *	[Butterplätzchen](butterplaetzchen)
+*   [Elisenlebkuchen](elisenlebkuchen)
 *   [Haselnussplätzchen](haselnussplaetzchen)
 *   [Kokosmakronen](kokosmakronen)
+*   [Panetone](panetone)
 
 
 ## Sonstiges
