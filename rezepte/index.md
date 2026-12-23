@@ -80,6 +80,7 @@ title: "Rezepte"
 ## Weihnachten
 
 *	[Butterplätzchen](butterplaetzchen)
+*   [Haselnussplätzchen](haselnussplaetzchen)
 
 
 ## Sonstiges
