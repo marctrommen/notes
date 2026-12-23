@@ -67,6 +67,7 @@ title: "Rezepte"
 *	[Chia Schoko Pudding](chia_schoko_pudding)
 *   [Dampfnudeln](dampfnudeln)
 *   [Dinkel-Kekse (ohne Ei, Laktose-frei)](dinkel_kekse)
+*   [Fränkisches Kirschenmännle](fraenkisches_kirschenmaennle)
 *   [Grießbrei](griesbrei)
 *   [Grießbrei mit Hartweizengrieß](griessbrei_mit_hartweizen)
 *   [Himbeer Spekulatius Dessert](himbeer_spekulatius_dessert)
