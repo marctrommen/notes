@@ -84,6 +84,7 @@ title: "Rezepte"
 
 *	[Butterplätzchen](butterplaetzchen)
 *   [Haselnussplätzchen](haselnussplaetzchen)
+*   [Kokosmakronen](kokosmakronen)
 
 
 ## Sonstiges
