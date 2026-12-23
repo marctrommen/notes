@@ -87,6 +87,7 @@ title: "Rezepte"
 ## Sonstiges
 
 *   [Feigensenf](feigensenf)
+*   [Ingwermarmelade](ingwermarmelade)
 *   [Ingwer-Shot](ingwer_shot)
 *   [Kräuterquark](kräuterquark)
 *   [Obazda](obazda)
