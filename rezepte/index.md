@@ -53,6 +53,7 @@ title: "Rezepte"
 *   [Tomatensoße für Nudeln](tomatennudelsosse)
 *   [Tzatsiki](tzatsiki)
 *   [Veganes Gyros](veganes_gyros)
+*   [Zucchinipuffer](zucchinipuffer)
 
 
 ## Backwaren
@@ -67,7 +68,6 @@ title: "Rezepte"
 *   [Rosinensemmeln](rosinensemmeln)
 *   [Vollkornbrot](vollkornbrot)
 *   [Vollkornsemmeln als Bäckerblume](vollkornsemmeln)
-*   [Zucchinipuffer](zucchinipuffer)
 
 
 ## Nachspeisen

@@ -22,7 +22,7 @@ title: "Zucchinipuffer"
 *	50g Käse, gerieben
 *	Salz und Pfeffer
 *	Basilikum
-*	Fondor
+*	Gemüsebrühe
 *	Öl
 
 
