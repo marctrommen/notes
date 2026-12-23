@@ -60,6 +60,7 @@ title: "Rezepte"
 *   [Colomba Pasquale 2](colomba_2)
 *   [Elisenlebkuchen](elisenlebkuchen)
 *   [Guglhupf mit Hefe, Sultaninen, Zitronat, Orangeat](guglhupf)
+*   [Karottenkuchen](karottenkuchen)
 *   [Mohnschnecken](mohnschnecken)
 *   [Rosinensemmeln](rosinensemmeln)
 *   [Vollkornbrot](vollkornbrot)
